@@ -2,8 +2,8 @@ Google Summer of Code 2016: Project Proposals
 ==========================
 
 ###Admins
-* Org Admin -- Allister Beharry (allisterb)
-* Org Admin -- Ken Duck
+* Org Admin -- Allister Beharry ([allisterb](https://github.com/allisterb))
+* Org Admin -- Ken Duck ([kenduck](https://github.com/kenduck))
 
 Introduction
 -----------------
