@@ -40,3 +40,23 @@ Useful libraries that can assist with the project(s) include the following, howe
 * com.rometools » rome : [RSS and Atom Utilities](http://rometools.github.io/rome/)
 
 ### Client front-ends
+
+DevAudit is a command line tool written in C# that runs both on Windows and Linux (on mono). It scans the following platforms looking for package dependencies, and identifies known vulnerabilities in the OSS Index database for the identified packages. Supported platforms include:
+
+* MSI: Programs installed through standard Microsoft Installers
+* Chocolatey: is a Machine Package Manager, somewhat like apt-get, but built with Windows in mind.
+* OneGet (PackageManagement): Unified interface to package management systems
+* NuGet: the package manager for the Microsoft development platform
+* Bower: A package management system for client-side programming on the World Wide Web.
+* Composer: PHP package management
+* Drupal: Drupal 8 modules
+* DPKG: Debian and Ubuntu packages
+* More on the way!
+
+The goal of these projects are to provide user-friendly front ends to the DevAudit command, hiding operation details. Suggested front ends include:
+
+* WinAudit: A Windows GUI front end
+* LinAudit: A Linux GUI front end
+* MonoDevelop: Create MonoDevelop Add-ins
+* Other IDEs: Add extensions to other IDEs
+
