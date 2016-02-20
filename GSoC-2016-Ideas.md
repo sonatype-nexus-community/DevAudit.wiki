@@ -24,8 +24,8 @@ Security feed data collectors are written in Java. They read feeds and extract s
 * Vulnerability title
 * Date
 * Description
-* Applicable CVE(s) if known
 * Product/package name
+* [Optional] Applicable CVE(s)
 
 Data will be submitted to the database through a special-purpose API.
 
@@ -55,8 +55,8 @@ DevAudit is a command line tool written in C# that runs both on Windows and Linu
 
 The goal of these projects are to provide user-friendly front ends to the DevAudit command, hiding operation details. Suggested front ends include:
 
-* WinAudit: A Windows GUI front end
-* LinAudit: A Linux GUI front end
-* MonoDevelop: Create MonoDevelop Add-ins
-* Other IDEs: Add extensions to other IDEs
+* **WinAudit**: A Windows GUI front end
+* **LinAudit**: A Linux GUI front end
+* **MonoDevelop**: Create MonoDevelop Add-ins [C#]
+* **Other IDEs**: Add extensions to other IDEs [Language is IDE specific]
 
