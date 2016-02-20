@@ -1,21 +1,26 @@
-Google Summer of Code 2016: Project Proposals
-==========================
+##Google Summer of Code 2016: Project Proposals
+
 
 ###Admins
+----------
 * Org Admin -- Allister Beharry ([allisterb](https://github.com/allisterb))
 * Org Admin -- Ken Duck ([kenduck](https://github.com/kenduck))
 
-Introduction
------------------
+###Introduction
+---------------
+2016 is the first year OSS Index will be applying to participate in the Google Summer of Code program. This page contains the projects and ideas we are interested in having students work with us on.
 
-OSS Index uses Java code to index a wide range of security lists and feeds from NVD CVEs to security feeds for operating system distributions like Debian Linux and server applications like Drupal.
+###About the org
+Security auditing is the primary focus of our organization and our software. Our strategic objective is to provide a complete end-to-end security auditing solution for developers that can detect security vulnerabilities at all levels of the application development process. Logically there are two major components or layers: the back-end or server or API component, and the front-end or client or auditor component. For brevity we'll refer to the back-end as simply OSS Index.
 
-The data is extracted from the feeds and loaded into a SQL database. The REST API then responds to queries for this data by the different front-end applications like DevAudit. The front-end tools query the OSS Index API using a standard query format. The job of the back-end Java code is to do text-mining, parsing, and extraction of the relevant security information from disparate sources 
+OSS Index uses Java code to index a wide range of security lists and feeds from [National Vulnerability Database Vulnerabilities](https://nvd.nist.gov/download.cfm) feeds to security feeds for operating system distributions like Debian Linux and server applications like Drupal.
 
-Proposed projects for Google Summer of Code 2016 include:
+The data is extracted from the feeds and loaded into a SQL database. The REST API then responds to queries for this data by the different front-end applications like DevAudit. The front-end tools query the OSS Index API using a standard query format. The job of the back-end Java code is to do text-mining, parsing, and extraction of the relevant security information from the very large set disparate sources. 
 
-* Security feed data collectors
-* Client front-ends
+Our proposed projects for Google Summer of Code 2016 are for the 2 major components of our system:
+
+* Security feed data collectors for our back-end.
+* Client front-ends.
 
 ### Security feed data collectors
 
