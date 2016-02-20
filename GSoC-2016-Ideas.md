@@ -55,8 +55,8 @@ DevAudit is a command line tool written in C# that runs both on Windows and Linu
 
 The goal of these projects are to provide user-friendly front ends to the DevAudit command, hiding operation details. Suggested front ends include:
 
-* **WinAudit**: A Windows GUI front end
-* **LinAudit**: A Linux GUI front end
+* **WinAudit**: A Windows GUI front end [C#]
+* **LinAudit**: A Linux GUI front end [C#]
 * **MonoDevelop**: Create MonoDevelop Add-ins [C#]
-* **Other IDEs**: Add extensions to other IDEs [Language is IDE specific]
+* **Other IDEs**: Add extensions to other IDEs [Language is IDE specific, but will depend on mentor knowledge]
 
