@@ -1,0 +1,1 @@
+[Dr. Dobb's article on white-box security scanners](http://www.drdobbs.com/security/whitebox-security-testing-using-code-sca/191901556?pgno=1)
