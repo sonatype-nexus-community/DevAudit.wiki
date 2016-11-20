@@ -3,3 +3,7 @@
 [HPE Security Fortify report finds application security is lacking in DevOps processes](http://sdtimes.com/hpe-security-fortify-report-finds-application-security-lacking-devops-processes/).
 
 [SANS Institute - A DevSecOps Playbook](https://www.sans.org/reading-room/whitepapers/analyst/devsecops-playbook-36792)
+
+[Sonatype 2016 State of the Software Supply Chain](https://www.sonatype.com/hubfs/SSC/2016_State_of_the_Software_Supply_Chain_Report.pdf)
+
+[Sonatype Application Health Check Guide](http://cdn2.hubspot.net/hubfs/1958393/eBooks/AHC_Guide.pdf?__hssc=31049440.19191920.1479611523700&__hstc=31049440.5bfc3a06de297b92ad1d692454daec7d.1479611523700.1479611523700.1479611523700.1&__hsfp=2096098066&hsCtaTracking=031c3e53-2f01-4d29-aa5f-dfa2cb2a0274%7Ce24a4fad-df60-4491-b4e8-777d5a6ff873)
