@@ -11,3 +11,5 @@
 [STRATEGIC PRINCIPLES FOR SECURING THE INTERNET OF THINGS (IoT)](https://www.dhs.gov/sites/default/files/publications/Strategic_Principles_for_Securing_the_Internet_of_Things-2016-1115-FINAL....pdf)
 
 [CIS Docker 1.11.0 Benchmark](https://benchmarks.cisecurity.org/tools2/docker/CIS_Docker_1.11.0_Benchmark_v1.0.0.pdf)
+
+[Open source and the software supply chain](https://opensource.com/article/16/12/open-source-software-supply-chain)
