@@ -13,3 +13,5 @@
 [CIS Docker 1.11.0 Benchmark](https://benchmarks.cisecurity.org/tools2/docker/CIS_Docker_1.11.0_Benchmark_v1.0.0.pdf)
 
 [Open source and the software supply chain](https://opensource.com/article/16/12/open-source-software-supply-chain)
+
+[SEI CERT Coding Standards Top 10 Secure Coding Practices](https://www.securecoding.cert.org/confluence/display/seccode/Top+10+Secure+Coding+Practices)
