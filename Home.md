@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Table of Contents
 
 [TOC]
@@ -5,16 +6,33 @@
 ## About
 DevAudit is an open-source, cross-platform, multi-purpose security auditing tool targeted at developers and DevOps practitioners that detects security vulnerabilities at multiple levels of the solution stack. DevAudit provides a wide array of auditing capabilities that automate security practices and implementation of security auditing in the software development life-cycle. DevAudit can scan your operating system and application package dependencies, application and application server configurations, and application code, for potential vulnerabilities based on data aggregated by [OSS Index]((https://ossindex.net/)) from a wide array of sources and data feeds such as the National Vulnerability Database (NVD) CVE data feed, the Debian Security Advisories data feed, Drupal Security Advisories, and several others. Support for other 3rd party vulnerability databases like vulners.com is also planned.
 
+=======
+# DevAudit: Development Auditing
+Latest release: 
+
+![Screenshot of DevAudit package source audit](https://lh3.googleusercontent.com/tR98RwJops5G97vjm6-lXWHAxAhLA_pvan7qKF9wrxJttPt6C8VW9kGnruvPnUJ7q1jV2exWGH9w=w1382-h957-no)
+
+
+
+![Screenshot of DevAudit configuration audit](https://lh3.googleusercontent.com/ZLnNFiFH-4KSFhE9Tvwqwz1jYUKpaxwlUhL7Zg_4Xojhp465fo4_armzWZ6kCIqE7C31qmQpcfuG=w1440-h957-no)
+##About
+DevAudit is an open-source, cross-platform, multi-purpose security auditing tool targeted at developers and DevOps practitioners that detects security vulnerabilities at multiple levels of the solution stack. DevAudit provides a wide array of auditing capabilities that automate security practices and implementation of security auditing in the software development life-cycle. DevAudit can scan your operating system and application package dependencies, application server configurations, and application source code for potential vulnerabilities based on data aggregated by OSS Index from a wide array of sources and data feeds such as the National Vulnerability Database (NVD) CVE data feed, the Debian Security Tracker feed, Drupal Security Advisories, and several others. Support for other 3rd party vulnerability databases like vulners.com is also planned.
+
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 DevAudit helps developers address at least 3 of the [OWASP Top 10](https://www.owasp.org/index.php/Top_10_2013) risks to web application development: 
 * [A9 Using Components with Known Vulnerabilities](https://www.owasp.org/index.php/Top_10_2013-A9-Using_Components_with_Known_Vulnerabilities)
 * [A5 Security Misconfiguration](https://www.owasp.org/index.php/Top_10_2013-A5-Security_Misconfiguration)
 * [A6 Sensitive Data Disclosure](https://www.owasp.org/index.php/Top_10_2013-A6-Sensitive_Data_Exposure)
 
+<<<<<<< HEAD
 as well as risks classified by MITRE in the CWE dictionary such as [CWE-2 Environment](http://cwe.mitre.org/data/definitions/2.html) and [CWE-200 Information Disclosure](http://cwe.mitre.org/data/definitions/200.html)
 
 ![Screenshot of DevAudit ASP.NET application audit](https://lh3.googleusercontent.com/WiMC-en25YIOG5lWzPjhF6D9l3WTw5GdY_ne-LjpbQcOcaWgzg2beS3fQc1YrCVblmPo59QIZMmWk98suJjEG_CGeC1gAEfPqZbOUbm59ibTwfuxvtHSr-dwNkp8NMzl7PYHHg=w1402-h815-no)
 
 As development progresses and its capabilities mature, DevAudit will be able to address the other risks on the OWASP Top 10 and CWE lists like Injection and XSS. With the focus on web and cloud and distributed multi-user applications, software development today is increasingly a complex affair with security issues and potential vulnerabilities arising at all levels of the stack developers rely on to deliver applications. The goal of DevAudit is to provide a platform for automating implementation of development security reviews and best practices at all levels of the solution stack from library package dependencies to application and server configuration to source code.
+=======
+as well as risks classified by MITRE in the CWE dictionary such as [CWE-2 Environment](http://cwe.mitre.org/data/definitions/2.html). As development progresses and its capabilities mature, DevAudit will be able to address the other risks on the OWASP Top 10 and CWE lists like Injection and XSS. With the focus on web and cloud and distributed multi-user applications, software development today is increasingly a complex affair with security issues and potential vulnerabilities arising at all levels of the stack developers rely on to deliver applications. The goal of DevAudit is to provide a platform for automating implementation of development security reviews and best practices at all levels of the solution stack from library package dependencies to application and server configuration to source code.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 ## Features
 * **Cross-platform with a Docker image also available.** DevAudit runs on Windows and Linux with *BSD and Mac support coming and ARM Linux a possibility. Only an up-to-date version of .NET or Mono is required to run DevAudit. A [DevAudit Docker image](https://hub.docker.com/r/ossindex/devaudit/) can also be pulled from Docker Hub and run without the need to install Mono.
@@ -25,7 +43,11 @@ As development progresses and its capabilities mature, DevAudit will be able to 
 
 * **Audit operating system and development package dependencies.** DevAudit audits Windows applications and pacakges installed via Chocolatey, Windows MSI and OneGet for vulnerabilities reported for specific versions. For development package dependencies and libraries, DevAudit audits NuGet v2 dependencies for .NET, Bower dependencies for nodejs, and Composer package dependencies for PHP. Support for many more is coming.
 
+<<<<<<< HEAD
 * **Audit application server configurations.** DevAudit audits the server version and the server configuration for the OpenSSH sshd, Apache httpd, MySQL, and Nginx servers with many more coming. Configuration auditing is based on the [Alpheus](https://github.com/allisterb/Alpheus) library and is done using full syntactic analysis of the server configuration files. Server configuration rules are stored in YAML text files and can be customized to the needs of developers. Support for many more servers and applications and types of analysis is coming.
+=======
+* **Audit application server configurations.** DevAudit audits the server version and the server configuration for the OpenSSH sshd, Apache httpd, MySQL, and Nginx servers with many more coming. Configuration auditing is based on the [Alpheus](https://github.com/allisterb/Alpheus) library and is done using full syntactic analysis of the server configuration files with easy-. Server configuration rules are stored in YAML text files and can be customized to the needs of developers. Support for many more servers and applications and types of analysis is coming.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 * **Audit application configuration.** DevAudit audits Microsoft ASP.NET applications and detects vulnerabilities present in the application configuration.
  
@@ -37,12 +59,19 @@ As development progresses and its capabilities mature, DevAudit will be able to 
 
 * **PowerShell** support. DevAudit can also be run inside the PowerShell system administration environment as cmdlets. Work on PowerShell support is paused at present but will resume in the near future with support for cross-platform Powershell both on Windows and Linux.
 
+<<<<<<< HEAD
 ## Requirements
 DevAudit is a .NET 4.6 application. To install locally on your machine you will need either the Microsoft .NET Framework 4.6 runtime on Windows, or Mono 4.4+ on Linux. .NET 4.6 should be already installed on most recent versions of Windows, if not then it is available as a Windows feature that can be turned on or installed from the Programs and Features control panel applet on consumer Windows, or from the Add Roles and Features option in Server Manager on server versions of Windows. For older versions of Windows, the .NET 4.6 installer from Microsoft can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48130).
 
 On Linux you must have a recent version (4.4.* or higher) of Mono. Check that the existing Mono packages provided by your distro are at least for Mono version 4.4 and above, otherwise you may have to install Mono packages manually.  Installation instructions for the most recent packages provided by the Mono project for several major Linux distros is [here](http://www.mono-project.com/docs/getting-started/install/linux/) It is recommended you have the mono-devel package installed as this will reduce the chances of missing assemblies.
 
 Alternatively on Linux you can use the DevAudit Docker image if you do not wish to install Mono and already have Docker installed on ypur machine.
+=======
+##Requirements
+DevAudit is a .NET 4.6 application. You will need either the Microsoft .NET Framework 4.6 runtime on Windows, or Mono 4.4+ on Linux. .NET 4.6 should be already installed on most recent versions of Windows, if not then it is available as a Windows feature that can be turned on or installed from the Programs and Features control panel applet on consumer Windows, or from the Add Roles and Features option in Server Manager on server versions of Windows. For older versions of Windows, the .NET 4.6 installer from Microsoft can be found [here](https://www.microsoft.com/en-us/download/details.aspx?id=48130).
+
+On Linux You must have a recent version (4.4.* or higher) of Mono. Check that the existing Mono packages provided by your distro are at least for Mono version 4.4 and above, otherwise you may have to install Mono packages manually.  Installation instructions for the most recent packages provided by the Mono project for several major Linux distros is [here](http://www.mono-project.com/docs/getting-started/install/linux/) It is recommended you have the mono-devel package installed as this will reduce the chances of missing assemblies.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 ## Installation
 DevAudit can be installed by the following methods:
@@ -50,11 +79,19 @@ DevAudit can be installed by the following methods:
 - Using a binary release archive file downloaded from Github for Windows or Linux. 
 - Using the release MSI installer downloaded from Github for Windows.
 - Using the Chocolatey package manager on Windows.
+<<<<<<< HEAD
 - Pulling the ossindex/devaudit image from Docker Hub on Linux.
 
 
 ### Building from source on Linux
 1. Pre-requisites: Mono 4.4+ and the mono-devel package which provides the compiler and other tools needed for building Mono apps. Your distro should have packages for at least Mono version 4.4 and above, otherwise manual installation instructions for the most recent packages provided by the Mono project for several major Linux distros are [here](http://www.mono-project.com/docs/getting-started/install/linux/)
+=======
+- Pulling the ossindex/devaudit Docker image from Docker Hub on Linux.
+
+
+### Building from source on Linux
+1. Pre-requisites: Mono 4.4+ and the mono-devel package which provides the compiler and other tools needed for building Mono apps. Check that the existing Mono packages provided by your distro are at least Mono version 4.4 and above, otherwise you may have to install Mono packages manually.  Installation instructions for the most recent packages provided by the Mono project for several major Linux distros are [here](http://www.mono-project.com/docs/getting-started/install/linux/)
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 2. Clone the DevAudit repository from https://github.com/OSSIndex/DevAudit.git
 
@@ -76,7 +113,11 @@ Note that NuGet on Linux may occasionally exit with `Error: NameResolutionFailur
 
 ### Installing from the release archive files on Windows on Linux
 1. Pre-requisites: You must have Mono 4.4+ on Linux or .NET 4.6 on Windows.
+<<<<<<< HEAD
 2. Download the latest release archive file for Windows or Linux from the project [releases](https://github.com/OSSIndex/DevAudit/releases) page. Unpack this file to a directory.
+=======
+2. Download the latest release archive file for Windows and Linux e.g [DevAudit-2.0.0.40-beta](https://github.com/OSSIndex/DevAudit/releases/tag/v2.0.0.40-beta) from the project [releases](https://github.com/OSSIndex/DevAudit/releases) page. Unpack this file to a directory.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 2. From the directory where you unpacked the release archive run `devaudit --help` on Windows or `./devaudit --help` on Linux. You should see the version and help screen printed.
 
@@ -100,9 +141,12 @@ DevAudit is also available on [Chocolatey](https://chocolatey.org/packages/devau
 3. Type `choco install devaudit`
 4. Run DevAudit.
 
+<<<<<<< HEAD
 ### Installing using Docker on Linux
 Pull the Devaudit image from Docker Hub: `docker pull ossindex/devaudit`. The image tagged `ossindex/devaudit:latest` (which is the default image that is downloaded) is built from the most recent release while `ossindex/devaudit:unstable` is built on the master branch of the source code and contains the newest additions albeit with less testing.
 
+=======
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 Concepts
 ---
 #### Audit Target
@@ -137,16 +181,32 @@ DevAudit considers the path to the binary file as c:\myproject\bin\Debug\app2.ex
 
 Audit Targets
 ---
+<<<<<<< HEAD
 #### Package Sources
+=======
+####Package Sources
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 - `msi`    Do a package audit of the Windows Installer MSI package source on Windows machines.
 
 - `choco`  Do a package audit of packages installed by the Choco package manager.
 
 - `oneget` Do a package audit of the system OneGet package source on Windows.
+<<<<<<< HEAD
 
 - `nuget` Do a package audit of a NuGet v2 package source. You must specify the location of the NuGet `packages.config` file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched for this file.
 - `bower` Do a package audit of a Bower package source. You must specify the location of the Bower `packages.json` file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched for this file.
 - `composer` Do a package audit of a Composer package source. You must specify the location of the Composer `composer.json` file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched for this file.
+
+- `dpkg` [Experimental] Do a package audit of the system dpkg package source on Debian Linux and derivatives.
+
+- `rpm` [Experimental] Do a package audit of the system RPM package source on RedHat Linux and derivatives.
+- `yum` [Experimental] Do a package audit of the system Yum package source on RedHat Linux and derivatives.
+=======
+
+- `nuget` Do a package audit of a NuGet v2 package source. You must specify the location of the NuGet packages.config file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched.
+- `bower` Do a package audit of a Bower package source. You must specify the location of the Bower packages.json file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched.
+- `composer` Do a package audit of a Composer package source. You must specify the location of the Composer composer.json file you wish to audit using the `-f` or `--file` option otherwise the current directory will be searched.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 - `dpkg` [Experimental] Do a package audit of the system dpkg package source on Debian Linux and derivatives.
 
@@ -161,12 +221,17 @@ For every package source the following general audit options can be used:
 
 Package sources tagged [Experimental] are only available in the master branch of the source code and may have limited back-end OSS Index support. However you can always list the packages scanned and artifacts available on OSS Index using the `list-packages` and `list-artifacts` options.
 
+<<<<<<< HEAD
 #### Applications
+=======
+####Applications
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 - `aspnet` Do an application audit on a ASP.NET application. The relevant options are:
 	- `-r --root-directory` Specify the root directory of the application. This is just the top-level application directory that contains files like Global.asax and Web.config.
 	- `-b --application-binary` Specify the application binary. The is the .NET assembly that contains the application's .NET bytecode. This file is usually a .DLL and located in the bin sub-folder of the ASP.NET application root directory.
 	- `-c --configuration-file` or `-o AppConfig=configuration-file` Specifies the ASP.NET application configuration file. This file is usually named Web.config and located in the application root directory. You can override the default @Web.config value with this option.
 	- `-o AppDevMode=enabled` Specifies that application development mode should be enabled for the audit. This mode can be used when auditing an application that is under development. Certain configuration rules that are tagged as disabled for AppDevMode (e.g running the application in ASP.NET debug mode) will not be enabled during the audit.
+<<<<<<< HEAD
 
 - `netfx` Do an application audit on a .NET application. The relevant options are:
 	- `-r --root-directory` Specify the root directory of the application. This is just the top-level application directory that contains files like App.config.
@@ -196,6 +261,8 @@ Package sources tagged [Experimental] are only available in the master branch of
 	* [Gendarme.Rules.Serialization](https://github.com/spouliot/gendarme/wiki/Gendarme.Rules.Serialization%28git%29)
 	* [Gendarme.Rules.Smells](https://github.com/spouliot/gendarme/wiki/Gendarme.Rules.Smells%28git%29)
 	* [Gendarme.Rules.Ui](https://github.com/spouliot/gendarme/wiki/Gendarme.Rules.Ui%28git%29)
+=======
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 - `drupal7` Do an application audit on a Drupal 7 application.
 	- `-r --root-directory` Specify the root directory of the application. This is just the top-level directory of your Drupal 7 install.
@@ -203,14 +270,22 @@ Package sources tagged [Experimental] are only available in the master branch of
 - `drupal8` Do an application audit on a Drupal 8 application.
 	- `-r --root-directory` Specify the root directory of the application. This is just the top-level directory of your Drupal 8 install.
 
+<<<<<<< HEAD
 All applications also support the following common options for auditing the application modules or plugins:
+=======
+All applications also support the following common options for auding the application modules or plugins:
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 - `--list-packages` Only list the application plugins or modules scanned by DevAudit.
 
 - `--list-artifacts` Only list the artifacts found on OSS Index for application plugins and modules scanned by DevAudit.
 
 - `--skip-packages-audit` Only do an appplication configuration or code analysis audit and skip the packages audit.
 
+<<<<<<< HEAD
 #### Application Servers
+=======
+####Application Servers
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 - `sshd` Do an application server audit on an OpenSSH sshd-compatible server.
 
 - `httpd` Do an application server audit on an Apache httpd-compatible server.
@@ -228,12 +303,23 @@ The following are audit options common to all application servers:
 - `-c --configuration-file` Specifies the server configuration file. e.g in the above audit the Apache configuration file is located at `/usr/local/apache2/conf/httpd.conf`. If you don't specify the configuration file DevAudit will try a default path which usually is whatever the default server configuration file path is on Ubuntu.
 - `-b --application-binary` Specifies the server binary. e.g in the above audit the Apache binary is located at `/usr/local/apache2/bin/httpd`. If you don't specify the binary path DevAudit will try a default path which usually is whatever the default server binary path is on Ubuntu.
 
+<<<<<<< HEAD
 Application servers also support the following common options for auditing the server modules or plugins:
+=======
+Application servers also support the following common options for auditing the application modules or plugins:
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 - `--list-packages` Only list the application plugins or modules scanned by DevAudit.
 
 - `--list-artifacts` Only list the artifacts found on OSS Index for application plugins and modules scanned by DevAudit.
 
+<<<<<<< HEAD
 - `--skip-packages-audit` Only do a server configuration audit and skip the packages audit.
+=======
+- `--skip-packages-audit` Only do an appplication / server configuration or code analysis audit and skip the packages audit.
+For example: 
+`devaudit drupal7 -r D:\Apps\drupal-7.53 --list-packages`
+will list the Drupal 7 modules found in the Drupal 7 application located at the path specified by -r.
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 ### Environments
 
@@ -272,7 +358,11 @@ DevAudit also ships as a Docker containerized app which allows users on Linux to
 
 `docker pull ossindex/devaudit[:label]`
 
+<<<<<<< HEAD
 The current images are about 131 MB compressed. By default the image labelled `latest` is pulled which is the most recent release of the program. An `unstable` image is also available which tracks the master branch of the source code. To run DevAudit as a containerized app:
+=======
+The current image is about 131 MB compressed. To run DevAudit as a containerized app:
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
 
 	docker run -i -t ossindex/devaudit TARGET [ENVIRONMENT] | [OPTIONS]
 
@@ -310,8 +400,11 @@ Troubleshooting
 If you encounter a bug or other issue with DevAudit there are a couple of things you can enable to help us resolve it:
 - Use the -d option to enable debugging output. Diagnostic information will be emitted during the audit run.
 - On Linux use the DEVAUDIT_TRACE variable to enable tracing program execution. The value of this variable must be in the format for [Mono tracing](http://www.mono-project.com/docs/debug+profile/debug/#tracing-program-execution) e.g you can set DEVAUDIT_TRACE=N:DevAudit.AuditLibrary to trace all the calls made to the audit library duing an audit.
+<<<<<<< HEAD
 
 Known Issues
 ---
 - On Windows you _must_ use the `-n --non-interactive` program option when piping or redirecting program output to a file otherwise a crash will result. This behaviour may be changed in the future to make non-interactive mode the default.
 - There appears to be an issue using the Windows console app [ConEmu](https://conemu.github.io/) and the Cygwin builds of the OpenSSH client when SSHing into remote Linux hosts to run Mono apps. If you run DevAudit this way you may notice strange sequences appearing sometimes at the end of console output. You may also have problems during keyboard interactive entry like entering passwords for SSH audits where the wrong password appears to be sent. If you are having problems entering passwords for SSH audits using ConEmu when working remotely, try holding the backspace key for a second or two to clear the input buffer before entering your password.
+=======
+>>>>>>> e3b5f622bb0ab3ddb8833c1fcf9a13d3d124ad00
