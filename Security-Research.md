@@ -14,4 +14,6 @@
 
 [Open source and the software supply chain](https://opensource.com/article/16/12/open-source-software-supply-chain)
 
+[VERT Research: A Security Review of Freelance Web Development](https://www.tripwire.com/state-of-security/featured/vert-research-security-review-freelance-web-development/?utm_source=The+State+of+Security+Newsletter)
+
 [SEI CERT Coding Standards Top 10 Secure Coding Practices](https://www.securecoding.cert.org/confluence/display/seccode/Top+10+Secure+Coding+Practices)
